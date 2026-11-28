@@ -20,12 +20,15 @@ ehthumbs.db
 Thumbs.db
 
 # Editor directories and files
+.vscode/
 .idea/
 *.swp
 *.swo
 *~
 
 # Environment files
+.env
+.env.local
 .env.*.local
 
 # Config files that may contain sensitive data
@@ -80,4 +83,3 @@ scratch/
 *.tar.bz2
 *.rar
 *.7z
-config.bat
